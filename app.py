@@ -1,5 +1,7 @@
-from flask import Flask 
-app=Flask(__name__)
+
+from flask import Flask
+
+app = Flask(__name__)
 
 @app.route("/")
 def home():
@@ -7,7 +9,7 @@ def home():
 
 @app.route("/login")
 def login():
-    return "Login coming soon"
+    return "Login successfull"
 
 @app.route("/products")
 def products():
@@ -17,5 +19,5 @@ def products():
 def cart():
     return "cart coming soon"
 
-if __name__=="__main__":
+if __name__ == "__main__":
     app.run()
